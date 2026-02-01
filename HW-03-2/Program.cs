@@ -5,7 +5,7 @@ namespace HW_03_2
 {
     class Program
     {
-        static ILogger Logger { get; set; }
+        private static ILogger? Logger { get; set; }
         static void Main(string[] args)
         {
             Logger = new Logger();

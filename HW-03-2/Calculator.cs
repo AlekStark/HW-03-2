@@ -3,12 +3,17 @@
 
 namespace HW_03_2
 {
-    public interface ICalculator /// Интерфейс для калькулятора
+    /// <summary>
+    /// Интерфейс для калькулятора
+    /// </summary>
+    public interface ICalculator
     {
         int Sum(int a, int b);
     }
-
-    public class Calculator() : ICalculator  ///Калькулятор на вход принимаем только целые числа (для добных нужно переделать на double)
+    /// <summary>
+    /// Калькулятор на вход принимаем только целые числа (для добных нужно переделать на double)
+    /// </summary>
+    public class Calculator() : ICalculator
     {
         public int Sum(int a, int b)
         {
